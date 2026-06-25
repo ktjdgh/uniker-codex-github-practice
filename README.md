@@ -21,3 +21,11 @@ Return the result as:
 - latest commit
 - next safe Git action
 
+## Text add test
+
+- Name: 김성호
+- Test text insert
+- Practice sentence for README editing
+- Git branch change test
+- Commit and pull request practice text
+
